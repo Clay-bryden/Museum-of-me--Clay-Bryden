@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<!-- comment comment comment -->
+
+<head>
+    <title>Museum of Me</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap"
+        rel="stylesheet">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+
+    </script>
+</head>
+
+<body>
+    <Header>
+        <a href="index.html" class="logo">
+            <span class="logo-sm">Museum of</span>
+            <span class="logo-Big">Me</Span>
+        </a>
+        <nav>
+            <ul class="primary-nav">
+                <li><a href="current.html">Current Stats</a></li>
+                <li><a href="archive.html">Archive</a></li>
+                <li><a href="logs.html">Logs</a></li>
+            </ul>
+        </nav>
+    </Header>
+
+    <section class="purple-bkg">
+        <div class="wrapper">
+            <h2>commonly Used Items</h2>
+            <Div class="grid-parent-slider">
+                <div> <model-viewer src="assets/2025-10-06 2.glb" auto-rotate camera-controls>
+                    </model-viewer> </div>
+
+                <Div>
+                    <h3> This Is My Phone</h3>
+                    <P>Can't think of one thing I use more</P>
+                    <a href="#" class="Button"></a>button</a>
+                </Div>
+            </Div>
+        </div>
+    </section>
+    <section class="people-I-See">
+        <div class="wrapper">
+            <h2>People I see</h2>
+            <div class="grid-parent-4">
+                <div><img src="Images/avataaars.png" alt="Ty-Avatar">
+                    <p>TY</p>
+                </div>
+                <div> <img src="Images/avataaars-4.png" alt="emily-Avatar">
+                    <p>Emily</p>
+                </div>
+                <div><img src="Images/avataaars-(2).png" alt="Noah">
+                    <p>Noah</p>
+                </div>
+                <div> <img src="Images/avataaars-(1).png" alt="Kiera-Avatar">
+                    <p>Kiera</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="Places-I-Am">
+        <div class="wrapper">
+            <h2>Places I am</h2>
+        </div>
+        <iframe src="https://www.google.com/maps/d/embed?mid=1VYpybXlDqedHFA1VYkXj643yX6zBLQ0&ehbc=2E312F" width="640"
+            height="480"></iframe>
+
+    </section>
+    <section class="Things-I-hear">
+        <div class="wrapper">
+            <h2>Things I hear</h2>
+            <div class="grid-parent-3">
+                <div><q>hows it going?</q>
+                    <audio controls>
+                        <source src="assets/cat_meow.mp3" type="audio/mp3">
+                    </audio>
+                </div>
+                <Div class="audio-card">
+                    <q>How did you sleep?</q>
+                    <audio controls>
+                        <source src="assets/cat_meow.mp3" type="audio/mp3">
+                    </audio>
+                </div>
+                <div> <audio controls>
+                        <q>Whats your major?</q></div>
+                <source src="assets/cat_meow.mp3" type="audio/mp3">
+                </audio>
+            </div>
+        </div>
+        </Div>
+    </section>
+</body>
+
+</html>
